@@ -7,6 +7,8 @@ const App = () => {
     <QueryClientProvider client={queryClient}>
       <h2>Fetch User</h2>
       <UserList />
+      <UserList />
+
     </QueryClientProvider>
   )
 }
